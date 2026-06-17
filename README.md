@@ -117,3 +117,22 @@ Tutorial 13のハンズオンでは、主に以下のファイルを編集・作
 ### APIテストツール
 
 本カリキュラムでは、VSCode拡張機能の **Thunder Client** を使用して動作確認を行います。
+
+# COACHTECH 教材 Tutorial 11-1 成果物
+
+COACHTECH 教材 Tutorial 11-1「API開発環境の構築と疎通確認」で作成した成果物です。
+Laravel (Laravel Sail) を使用してAPI環境を構築し、Postmanを用いて疎通確認を行う練習を目的としています。
+
+## 使用技術
+- PHP 8.x
+- Laravel 10.x
+- REST API（JSONレスポンス）
+- Postman（動作確認）
+
+## 🛠️ 動作確認したAPIルート
+`sail artisan route:list --path=api` で確認した以下のAPIルートの動作確認を行いました。
+
+- `GET  /api/hello` （Hello Worldの確認）
+- `GET  /api/hello/{name}` （パラメータ受け取りの確認）
+- `POST /api/echo` （POSTリクエストの確認）
+- `api/tasks` から始まる各種タスク管理API（CRUD）S
